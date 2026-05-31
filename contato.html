@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Cultural - Cadastro e Propostas</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="img/Logo.jpg">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="img/Logo.jpg" alt="Logo Casa de Cultura Raul Seixas" style="width: 35px; height: 35px; object-fit: cover; border-radius: 50%;">
+            <span>CULTURA SP</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="contato.html" class="active-nav">Contato</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="form-section">
+            <div class="form-container">
+                <h2>Formulário de Cadastro</h2>
+                <p class="form-subtitle">
+                    Tem um projeto ou deseja se cadastrar? Os campos com <span class="required">*</span> são obrigatórios.
+                </p>
+
+                <form action="mailto:casadeculturaraulseixas@gmail.com" method="POST" enctype="text/plain">
+
+                    <div class="form-group">
+                        <label for="nome">
+                            Nome Completo <span class="required">*</span>
+                        </label>
+                        <input type="text" id="nome" name="Nome" placeholder="Digite seu nome completo" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="banda">
+                            Nome da Banda / Grupo / Iniciativa
+                        </label>
+                        <input type="text" id="banda" name="Banda" placeholder="Digite o nome se houver">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Gênero <span class="required">*</span></label>
+                        <div class="radio-group">
+                            <div class="radio-item">
+                                <input type="radio" id="masculino" name="Gênero" value="Masculino" required>
+                                <label for="masculino">Masculino</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="feminino" name="Gênero" value="Feminino">
+                                <label for="feminino">Feminino</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="naoInformar" name="Gênero" value="Prefiro não informar">
+                                <label for="naoInformar">Prefiro não informar</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="participantes">Número de Participantes</label>
+                        <input type="number" id="participantes" name="Participantes" min="1" placeholder="Quantidade de integrantes" oninput="this.value = this.value.replace(/[^0-9]/g, '');">
+                        <p class="form-info">Campo opcional se for inscrição individual.</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="atividade">
+                            Tipo de Atividade / Projeto <span class="required">*</span>
+                        </label>
+                        <select id="atividade" name="Tipo de Atividade" required>
+                            <option value="">Selecione uma opção</option>
+                            <option value="Atividade Física">Atividade Física (Ex: Zumba)</option>
+                            <option value="Projeto Social">Projeto Social / Infantil (Ex: PIÁ)</option>
+                            <option value="Música / Banda">Música / Banda / MCs</option>
+                            <option value="Evento Cultural">Evento Cultural / Batalhas</option>
+                            <option value="Apresentação">Apresentação Artística</option>
+                            <option value="Educação / Oficina">Educação / Oficina / Monitoria</option>
+                            <option value="Outro">Outro</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="descricao">
+                            Mais Informações / Proposta do Projeto <span class="required">*</span>
+                        </label>
+                        <textarea id="descricao" name="Descrição" placeholder="Descreva seus objetivos, histórico e detalhes da sua atividade cultural..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Enviar Proposta / Cadastro</button>
+                </form>
+
+                <div class="form-footer-text">
+                    Ao clicar em "Enviar Proposta", seu cliente de e-mail local abrirá uma mensagem direcionada para:<br>
+                    <strong>casadeculturaraulseixas@gmail.com</strong>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+</body>
+</html>

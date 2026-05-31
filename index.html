@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Cultural - Programação e Unidades</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="img/Logo.jpg">
+
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="img/Logo.jpg" alt="Logo Casa de Cultura Raul Seixas" style="width: 35px; height: 35px; object-fit: cover; border-radius: 50%;">
+            <span>CULTURA SP</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="contato.html">Contato</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="progra">
+            <article id="pg">
+                <div class="pg-header">
+                    <h2>Programação Cultural</h2>
+                    <div class="tabs">
+                        <button class="btn-tab active" data-filter="semanal">Semanal</button>
+                        <button class="btn-tab" data-filter="mensal">Mensal</button>
+                    </div>
+                </div>
+                
+                <div id="pro-container" class="grid-programacao">
+                    </div>
+            </article>
+        </section>
+
+        <section class="mapa-section">
+            <article class="mapa-container">
+                <h2>Nossas Unidades</h2>
+                <div class="mapa-wrapper">
+                    <div id="map-display"></div>
+                    <div class="maps" id="lista-unidades">
+                        </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="proje">
+            <h2>Projetos em Destaque</h2>
+            <div id="projetos-container" class="grid-projetos">
+                </div>
+        </section>
+        <footer class="site-footer">
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h3>Casa de Cultura Raul Seixas</h3>
+            <p>Um espaço de convivência, arte, formação e expressão cultural voltado para a comunidade e o protagonismo juvenil.</p>
+        </div>
+        
+        <div class="footer-col">
+            <h3>Informações de Contato</h3>
+            <p>📍 <strong>Endereço:</strong> Rua Murmúrios da Tarde, 211 - Itaquera, São Paulo - SP, 08253-150</p>
+            <p>📞 <strong>Telefone:</strong> (11) 2521-1748</p>
+            <p>✉️ <strong>E-mail:</strong> casadeculturaraulseixas@gmail.com</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Horário de Funcionamento</h3>
+            <p>Segunda a Sexta: 08h às 20h</p>
+            <p>Sábados e Domingos: Conforme programação de eventos</p>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2026 Portal Cultural - Casa de Cultura Raul Seixas. Todos os direitos reservados.</p>
+    </div>
+</footer>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
